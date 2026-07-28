@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+  <html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: radial-gradient(circle at center,
+                    #3b3b3b 0%,
+                    #1f1f1f 45%,
+                    #000000 100%);
+        }
+
+        header {
+            width: 100%;
+            padding: 25px 150px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            margin-right: 150px;
+        }
+
+        .logo {
+            font-size: 38px;
+            font-weight: bold;
+            color: white;
+        }
+
+        .logo span {
+            color: #63ee17;
+        }
+
+        .logo:hover {
+            color: #63ee17;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 18px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: #63ee17;
+            transition: cubic-bezier(0.075, 0.82, 0.165, 1);
+        }
+
+        nav button {
+            background: transparent;
+            color: white;
+            border: 2px solid #63ee17;
+            padding: 10px 22px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        nav button:hover {
+            background: #7ee319;
+            color: black;
+
+        }
+
+        .hero {
+            width: 100%;
+            height: 85vh;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 100px;
+        }
+
+        .content {
+            width: 50%;
+        }
+
+        .content h3 {
+            color: #63ee17;
+            font-size: 25px;
+            margin-top: 70px;
+        }
+
+        .content h1 {
+            font-size: 45px;
+            margin-bottom: 15px;
+            color: white;
+
+        }
+
+        .content h2 {
+
+            color: transparent;
+            -webkit-text-stroke: 1px #63ee17;
+            text-transform: uppercase;
+            font-size: 35px;
+            margin-bottom: 15px;
+
+        }
+
+        .content h4 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: white;
+
+        }
+
+        .content p {
+            width: 500px;
+            font-size: 20px;
+            line-height: 38px;
+            color: #ddd;
+            margin-bottom: 35px;
+
+        }
+
+        .content p span {
+            color: #63ee17;
+        }
+
+        .btn {
+            display: inline-block;
+            text-decoration: solid;
+            background: #63ee17;
+            color: transparent;
+            -webkit-text-stroke: 2px #ffffff;
+            text-transform: uppercase;
+            padding: 15px 35px;
+            border-radius: 12px;
+            font-size: 20px;
+
+        }
+
+        .btn:hover {
+            background: rgb(149, 146, 146);
+            color: #63ee17;
+            transition: .4s;
+        }
+
+        .image img {
+            width: 400px;
+            height: auto;
+            margin-left: 0;
+            border-radius: 700px;
+            transition: .5s;
+        }
+
+        .image img:hover {
+
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+
+        .box {
+            height: 1000px;
+            width: 1000px;
+        }
+
+        .content2 {
+            width: 1000px;
+            font-size: 25px;
+            line-height: 38px;
+            color: #ddd;
+            margin-top: 120px;
+            margin-left: 270px;
+        }
+
+        .content2 span {
+            color: #63ee17;
+        }
+
+        .ui img {
+            width: 550px;
+            height: auto;
+            margin-left: 420px;
+            margin-top: 100px;
+            border-radius: 10px;
+            transition: .5s;
+        }
+
+        .ui img:hover {
+
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .head h1 {
+            color: #a9a9a9;
+            font-size: 45px;
+            margin-top: 70px;
+            margin-left: 660px;
+
+        }
+
+        .head h2 {
+            color: #63ee17;
+            font-size: 25px;
+            margin-top: 20px;
+            margin-left: 700px;
+
+        }
+
+        body {
+            background: #222;
+            font-family: Arial, sans-serif;
+            color: #fff;
+        }
+
+        .skills {
+            width: 100%;
+            max-width: 1200px;
+            margin: 50px auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            row-gap: 100px;
+            column-gap: 100px;
+            margin-left: 100px;
+        }
+
+        .card {
+            height: 320px;
+            width: 370px;
+            margin: auto;
+            background: #2b2b2b;
+            border-radius: 20px;
+            padding: 35px 25px;
+            text-align: center;
+            border: 2px solid #555;
+            box-shadow: 0 0 15px rgba(255, 255, 255, .15);
+            transition: .5s;
+
+
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 0 25px #63ee17;
+        }
+
+        .card img {
+            width: 100px;
+            height: 70px;
+            border: 4px solid #ddd;
+            border-radius: 50%;
+            padding: 10px;
+            background: #333;
+        }
+
+        .card h2 {
+            color: #63ee17;
+            margin: 20px 0 15px;
+            font-size: 32px;
+        }
+
+        .card p {
+            font-size: 20px;
+            line-height: 1.7;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    .project-card{
+    display: flex;
+    width: 80%;
+    height: 200px;
+    max-width: 1000px;
+   margin-left: 320px;
+   margin-top: 100px;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 2px solid #555;
+            box-shadow: 0 0 15px rgba(255, 255, 255, .15);
+            transition: .5s;
+    }
+    .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 0 25px #63ee17;
+        }
+.left{
+    width: 35%;
+    background: #63d803;
+    color: #050505;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.left h2{
+    font-size:45px;
+    line-height:1.2;
+    text-align:center;
+}
+
+.right{
+    width: 65%;
+    background: #464748;
+    padding: 30px;
+}
+
+.right p{
+    font-size: 22px;
+    line-height: 1.8;
+}
+
+.right span{
+    color: #64eb42;
+    font-weight: bold;
+}
+@media (max-width:768px){
+
+    .project-card{
+        flex-direction: column;
+        width: 95%;
+    }
+
+    .left,
+    .right{
+        width: 100%;
+    }
+
+    .left h1{
+        font-size: 35px;
+    }
+}
+.pro{
+    color: #a9a9a9;
+            font-size: 45px;
+            margin-top: 90px;
+            margin-left: 660px;
+}
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            Nagavalli<span>Designs</span>
+        </div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <button></a>Download CV</button>
+        </nav>
+    </header>
+
+    </section>
+    <section class="hero" id="home">
+        <section class="hero">
+            <div class="content">
+                <h3>Hii! Iam</h3>
+                <h1>Nagavalli Sankar</h1>
+                <h2>UI/UX Designer</h2>
+                <h4>A Creative UI/UX Designer Form Madurai</h4>
+
+                <p>
+                    I'm <span>Creative Designer</span> based in Madurai Elysium,
+                    and I'm very passionate & dedicated to my work.
+                </p>
+                <a href="#" class="btn">About Me</a>
+
+            </div>
+            <div class="image">
+                <img src="ChatGPT Image Jul 17, 2026, 04_30_17 PM.png" alt="">
+            </div>
+            </div>
+        </section>
+    </section>
+    <div class="box" id="about">
+        <div class="box">
+
+            <div class="ui">
+                <img src="gr_uuid_6d5c1206-8b7e-4dcd-85bc-b6a878ec0466.png" alt="">
+            </div>
+            <p class="content2">Hi! <span> I'm Nagavalli Sankar,</span> a passionate <span>UI/UX Designer</span>and
+                Front-End Developer from <span>Madurai.</span>
+                I specialize in designing clean,<span> modern, and responsive user interfaces that provide a great user
+                    experience.</span> I enjoy turning creative ideas into real websites using<span> HTML, CSS,
+                    JavaScript,</span> and modern web technologies
+                I am always eager to learn new skills and take on exciting challenges.</p>
+        </div>
+        <div class="head">
+            <h1 span>MY SKILLS</span></h1>
+            <h2>WHAT I DO!</h2>
+            <section class="skills" id="skills"></section>
+            <section class="skills">
+                <div class="card">
+                    <img src="HTML.PNG" alt="HTML">
+                    <h2>HTML</h2>
+                    <p>I use HTML5 to build well-structured, semantic, and accessible web pages.</p>
+                </div>
+
+                <div class="card">
+                    <img src="css.png" alt="CSS">
+                    <h2>CSS</h2>
+                    <p>I use CSS3 to design responsive and visually appealing layouts.</p>
+                </div>
+
+                <div class="card">
+                    <img src="js.png" alt="JavaScript">
+                    <h2>JavaScript</h2>
+                    <p>I use JavaScript to add interactivity and dynamic behavior to websites.</p>
+                </div>
+
+                <div class="card">
+                    <img src="figma.png" alt="Figma">
+                    <h2>Figma</h2>
+                    <p>I use Figma to design user-friendly UI/UX layouts and prototypes.</p>
+                </div>
+
+                <div class="card">
+                    <img src="word.png" alt="WordPress">
+                    <h2>WordPress</h2>
+                    <p>I use WordPress to build and customize websites.</p>
+                </div>
+
+                <div class="card">
+                    <img src="sql.png" alt="SQL">
+                    <h2>SQL</h2>
+                    <p>I have basic knowledge of SQL for managing and retrieving data.</p>
+                </div>
+            </section>
+        </div>
+           <h2 class="pro"><span>Projects</span></h2>
+        <section id="projects">
+<div class="project-card">
+     
+    <div class="left">
+        <h1>HTML & CSS Projects</h1>
+    </div>
+
+    <div class="right">
+        <p> <a href="http://127.0.0.1:5500/carddesigning.html"><span> SkinCare Website </span></a>- Responsive website layout...</p>
+        <p><a href=""></a></p>
+    </div>
+</div>
+    <div class="project-card">
+    <div class="left">
+        <h1>JavaScript</h1>
+    </div>
+    <div class="right">
+        <p><a href="http://127.0.0.1:5500/OTP.HTML"><span>Guess Num</span></a>-Client-side form validation using JavaScript for better user input handling.</p>
+        <p><a href="http://127.0.0.1:5500/preview.html"><span>E-commerce</span></a>-using javascript for better user input handing </p>
+    </div>
+    </div>
+    <div class="project-card">
+        <div class="left">
+            <h1>UI/UX Design (Figma)</h1>
+        </div>
+        <div class="right">
+            <p><a href="https://www.figma.com/proto/kEjzzjEejkD57azQhFpMhK/Untitled?node-id=58-37&p=f&t=C4JKG84devyvpNMs-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=58%3A20"><span>Mamaearth</span></a>-Complete UI/UX design process covering user research, wireframes, high-fidelity UI screens, interactive prototype, and user-centric design principles in Figma</p>
+        </div>
+    </div>
+     <div class="project-card">
+        <div class="left">
+            <h1>WordPress Projects</h1>
+            </div>
+            <div class="right">
+            <p><a href="https://dev-nagavalli.pantheonsite.io/"><span>Construction Website</span></a>Developed a WordPress tourism website with custom theme styling, dynamic content management, responsive design, SEO optimization, and improved user experience.</p>
+        </div>
+     </div>
+</section>
+    </div>
+</body>
+
+</html>
